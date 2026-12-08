@@ -1,0 +1,16 @@
+{
+  "name": "simple-three-game",
+  "version": "1.0.0",
+  "description": "Simple gentle Three.js scene for Paradisio",
+  "main": "index.js",
+  "scripts": {
+    "build": "echo 'Static web build complete'"
+  },
+  "keywords": [
+    "threejs",
+    "paradisio",
+    "pflv"
+  ],
+  "author": "",
+  "license": "MIT"
+}
