@@ -1,0 +1,6 @@
+{
+  "appId": "com.paradisio.simplethreegame",
+  "appName": "Simple Three Game",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
